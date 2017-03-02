@@ -1,1 +1,1 @@
-© Shukla Group, University of Illinois Urbana-Champaign
+© Shukla Group, UIUC
