@@ -40,7 +40,7 @@ Checking connectivity... done.
 This will create a folder named optimalProbes in your current working directory.
 </section>
 
-<div id="diagnostics">
+<section id="diagnostics">
 ## Check Installation
 To ensure that you have setup correctly:
 ```
@@ -52,4 +52,4 @@ To check the Optimal Probes Software version number:
 ~ $ cd optimalProbes
 ~ $ source diagnosticRun -version
 ```
-</div>
+</section>
