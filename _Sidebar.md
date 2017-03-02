@@ -1,1 +1,1 @@
-&nbsp; <li> <a href="https://github.com/ShuklaGroup/optimalProbes/wiki">Home</a> 
+<a href="https://github.com/ShuklaGroup/optimalProbes/wiki">Home</a> 
