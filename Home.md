@@ -9,5 +9,5 @@ Mittal, S and Shukla, D. "Optimal Probes: An Efficient Method to Select Deer Dis
 
 ## References
 <section id="mcgibbon2015variational">
-[1] McGibbon, R T, and Pande, V S. "Variational cross-validation of slow dynamical modes in molecular kinetics." The Journal of chemical physics 142.12 (2015).
+[1] McGibbon, R T and Pande, V S. "Variational cross-validation of slow dynamical modes in molecular kinetics." The Journal of chemical physics 142.12 (2015).
 </section>
