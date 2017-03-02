@@ -1,3 +1,4 @@
+<section id="dependencies">
 ## Dependencies
 
 Please ensure the following dependencies are met before using Optimal Probes.
@@ -22,7 +23,9 @@ Osprey 1.0.0.dev0
 osprey 1.0.0.dev0
 ```
 Other versions of the softwares may also be compatible with Optimal Probes but have not been tested by the developers.
+</section>
 
+<section id="installation">
 ## Install Optimal Probes
 Once you have made sure that the above software are correctly installed, download Optimal Probes from the source as below.
 ```
@@ -34,3 +37,4 @@ Unpacking objects: 100% (3/3), done.
 Checking connectivity... done.
 ```
 This will create a folder named optimalProbes in your current working directory.
+</section>
