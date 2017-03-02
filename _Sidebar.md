@@ -7,4 +7,4 @@
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Get-Started/#datasets">Datasets</a> <br>
 <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/The-Team">The Team</a> <br>
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/The-Team">Developers</a> <br>
-&nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/The-Team">Citation</a> <br>
+<a href="https://github.com/ShuklaGroup/optimalProbes/wiki">Citation</a> <br>
