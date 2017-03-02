@@ -1,3 +1,4 @@
+Please follow these instructions when downloading and installing Optimal Probes.
 <section id="dependencies">
 ## Dependencies
 
