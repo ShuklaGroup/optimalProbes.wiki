@@ -46,6 +46,13 @@ To ensure that you have setup correctly:
 ```
 ~ $ cd optimalProbes
 ~ $ source diagnosticRun
+Welcome to Optimal Probes!
+Please wait as we check the installation ...
+
+Optimal Probes version 1.0
+MSMBuilder version: 3.4.0
+MDTraj version: 1.7.2
+osprey 1.0.0.dev0
 ```
 To check the Optimal Probes Software version number:
 ```
