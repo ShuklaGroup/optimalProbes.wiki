@@ -1,1 +1,4 @@
-<a href="https://github.com/ShuklaGroup/optimalProbes/wiki">Home</a> 
+<a href="https://github.com/ShuklaGroup/optimalProbes/wiki">Home</a> <br>
+<a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Installation">Installation</a> <br>
+&nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Installation#dependecies">Dependencies</a>
+
