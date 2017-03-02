@@ -5,3 +5,4 @@
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Installation/#diagnostics">Check Installation</a> <br>
 
 
+[Link Text](https://github.com/ShuklaGroup/optimalProbes/wiki/Installation/#diagnostics)
