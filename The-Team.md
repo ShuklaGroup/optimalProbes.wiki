@@ -1,6 +1,6 @@
 Optimal Probes was developed by <a href="http://www.shuklagroup.org/">Shukla Group</a> at the University of Illinois Urbana-Champaign.
 
-## Developers:
+## Developers
 
 Shriyaa Mittal <br>
 smittal6 [at] illinois [dot] edu
