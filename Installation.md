@@ -51,4 +51,4 @@ To check the Optimal Probes Software version number:
 ~ $ cd optimalProbes
 ~ $ source diagnosticRun -version
 ```
-</div
+</div>
