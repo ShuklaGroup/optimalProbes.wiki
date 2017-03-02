@@ -38,3 +38,17 @@ Checking connectivity... done.
 ```
 This will create a folder named optimalProbes in your current working directory.
 </section>
+
+<section id="diagnostics">
+## Check Installation
+To ensure that you have setup correctly:
+```
+~ $ cd optimalProbes
+~ $ source diagnosticRun
+```
+To check the Optimal Probes Software version number:
+```
+~ $ cd optimalProbes
+~ $ source diagnosticRun -version
+```
+</section>
