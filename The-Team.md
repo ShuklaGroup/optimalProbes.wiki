@@ -5,7 +5,7 @@ Optimal Probes was developed by <a href="http://www.shuklagroup.org/">Shukla Gro
 Shriyaa Mittal <br>
 smittal6 [at] illinois [dot] edu
 
-Diwakar Shukla <br>
+Diwakar Shukla (Principal Investigator)<br>
 diwakar [at] illinois [dot] edu
 
 ## Citation: <br>
