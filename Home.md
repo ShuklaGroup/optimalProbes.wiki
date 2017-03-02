@@ -4,7 +4,7 @@ This website explains the workflow and is a guide to the user to obtain their ow
 
 For more information, please visit <a href="http://www.shuklagroup.org/">http://www.shuklagroup.org</a>.
 
-## Citation: <br>
+## Citation <br>
 Mittal, S and Shukla, D. "Optimal Probes: An Efficient Method to Select Deer Distance Restraints using Machine Learning." Biophysical Journal 112.3 (2017).
 
 ## References
