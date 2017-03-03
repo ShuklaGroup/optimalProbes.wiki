@@ -18,7 +18,4 @@ If you are sure you have obtained the correct results and the program has run wi
 ~ $ source <sourceCodePath>/clean
 ```
 
-Now, you will see folders such as ITER1, ITER2 and so on, which contain the residue sets scored, the corresponding MSM and scored files. This Jupyter Notebook provides a guide to how you can extract the information from the data generated.
-
-
-<iframe src="https://github.com/ShuklaGroup/Theano-tutorial/blob/master/algebra.ipynb" width="100%" height="800" scrolling="yes"></iframe>
+Now, you will see folders such as ITER1, ITER2 and so on, which contain the residue sets scored, the corresponding MSM and scored files. This <a href="https://github.com/ShuklaGroup/optimalProbes/blob/master/optimalProbesAnalysis.ipynb">Jupyter Notebook</a> provides a guide to how you can extract the information from the data generated.
