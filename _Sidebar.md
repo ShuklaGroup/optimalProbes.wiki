@@ -5,6 +5,7 @@
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Installation/#diagnostics">Check Installation</a> <br>
 <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Get-Started">Get Started</a> <br>
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Get-Started/#datasets">Datasets</a> <br>
+&nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Get-Started/#input">Input File</a> <br>
 <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/The-Team">The Team</a> <br>
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/The-Team">Developers</a> <br>
 <a href="https://github.com/ShuklaGroup/optimalProbes/wiki">Citation</a> <br>
