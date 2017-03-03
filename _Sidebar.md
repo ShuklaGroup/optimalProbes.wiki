@@ -7,6 +7,7 @@
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Get-Started/#datasets">Datasets</a> <br>
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Get-Started/#input">Input File</a> <br>
 <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/Tutorial">Tutorial</a> <br>
+<a href="https://github.com/ShuklaGroup/optimalProbes/blob/master/optimalProbesAnalysis.ipynb">Analysis</a> <br>
 <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/The-Team">The Team</a> <br>
 &nbsp;&nbsp; <a href="https://github.com/ShuklaGroup/optimalProbes/wiki/The-Team">Developers</a> <br>
 <a href="https://github.com/ShuklaGroup/optimalProbes/wiki">Citation</a> <br>
