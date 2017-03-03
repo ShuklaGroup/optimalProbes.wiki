@@ -13,7 +13,8 @@ Make sure you have the compatiblePairs.txt already generated and in the current 
 ```
 
 ## Clean your directory 
-If you are sure you have obtained the correct results and the program has run without faults, you can clean your directory of temporary files using the following this script. This will delete all log files generated during the program execution.
+If you are sure you have obtained the correct results and the program has run without faults, you can clean your directory of temporary files using the following script. This will delete all log files generated during the program execution.
 ```
 ~ $ source <sourceCodePath>/clean
 ```
+Now, you will see folders such as ITER1, ITER2 and so on, which contain the residue sets scored, the corresponding MSM and scored files. This Jupyter Notebook provides a guide to how you can extract the information from the data generated.
