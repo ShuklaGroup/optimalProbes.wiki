@@ -80,5 +80,4 @@ The choice of a Markovian lagtime is required to develop a Markov State Model an
 clusters=200
 lagtime=500
 ```
-
 </section>
