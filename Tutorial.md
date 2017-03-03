@@ -9,7 +9,7 @@ A word of caution, this script is a little heavy and may take long depending on 
 ## Build and Score MSMs
 Make sure you have the compatiblePairs.txt already generated and in the current folder.
 ```
-~ $ source <sourceCodePath>/run <path-to-input-file/sample.inp>`
+~ $ source <sourceCodePath>/run <path-to-input-file/sample.inp>
 ```
 
 ## Clean your directory 
