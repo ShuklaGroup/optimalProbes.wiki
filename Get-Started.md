@@ -29,6 +29,8 @@ percentCrossover=20
 
 #### Experiment Constraints
 Please ensure these values are set according to the instrument using which you will conduct your experiment and the protein of your interest. The minimum and maximum number of probes specify the number of site labeled cysteine mutations you would be able to perform given the resources the amount of protein required for experiment.
+
+NB: distance values are in nm (10<sup>-9</sup>m)
 ```
 DEER_low = 1.8
 DEER_up = 6.0
