@@ -60,10 +60,12 @@ MSMBuilder version: 3.4.0
 MDTraj version: 1.7.2
 osprey 1.0.0.dev0
 ```
+
 To check the Optimal Probes Software version number:
 ```
 ~ $ cd optimalProbes
 ~ $ source diagnosticRun -version
 Optimal Probes version 1.0
 ```
+
 </section>
