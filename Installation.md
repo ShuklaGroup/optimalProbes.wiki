@@ -35,6 +35,7 @@ Other versions of the softwares may also be compatible with Optimal Probes but h
 <section id="installation">
 ## Install Optimal Probes
 Once you have made sure that the above software are correctly installed, download Optimal Probes from the source as below.
+
 ```
 ~ $ git clone https://github.com/ShuklaGroup/optimalProbes.git
 Cloning into 'optimalProbes'...
@@ -49,6 +50,7 @@ This will create a folder named optimalProbes in your current working directory.
 <section id="diagnostics">
 ## Check Installation
 To ensure that you have setup correctly:
+
 ```
 ~ $ cd optimalProbes
 ~ $ source diagnosticRun
