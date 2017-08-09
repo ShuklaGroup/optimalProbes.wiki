@@ -4,6 +4,12 @@ Please follow these instructions when downloading and installing Optimal Probes.
 
 Please ensure the following dependencies are met before using Optimal Probes.
 
+Python 2.7.11
+```
+~ $ python -V
+Python 2.7.11 :: Anaconda 4.0.0 (64-bit)
+```
+
 MSMBuilder 3.4.0
 ```
 ~ $ ipython
