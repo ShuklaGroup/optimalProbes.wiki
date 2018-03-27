@@ -11,9 +11,7 @@ Mittal S and Shukla D. "Predicting Optimal DEER Label Positions to Study Protein
 
 Mittal S and Shukla D. "Optimal Probes: An Efficient Method to Select Deer Distance Restraints using Machine Learning". Biophysical Journal 112.3 (2017). 
 
-
-
-Selvam B, Mittal S and Shukla D. "In silico Predictions of Conformational States of Bacterial Transporter PepT<sub>So</sub>". Submitted (2017) 
+Selvam B, Mittal S and Shukla D. "In silico Predictions of Conformational States of Bacterial Transporter PepT<sub>So</sub>". Submitted (2018) 
 
 
 ## References
